@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<root>
+
+    <usuaris>
+
+        <usuari>
+            <email>admin@gmail.com</email>
+            <password>1234</password>
+            <rol>admin</rol>
+        </usuari>
+
+        <usuari>
+            <email>client@gmail.com</email>
+            <password>1234</password>
+            <rol>client</rol>
+        </usuari>
+
+    </usuaris>
+
+</root>
